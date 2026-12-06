@@ -1,13 +1,45 @@
-# EXPERIMENT 0001
+# Experiment 0001
 
-Goal:
+## The Laegna Four-Value Logic Catalog
 
-Bootstrap the repository.
+Status: Proposed
+Version: 0.001
 
-Status:
+Purpose
 
-Completed.
+Create a machine-readable and critically analysable foundation for the four Laegna states:
 
-Output:
+- E = Posetion
+- A = Position
+- O = Negation
+- I = Negotion
 
-Initial documentation framework established.
+Objectives
+
+- Formal definitions
+- State relationships
+- Twenty worked examples
+- Software mappings
+- Criticism and limitations
+
+Deliverables
+
+- EXPERIMENT.md
+- logic.json
+- relations.json
+- examples.json
+- analysis.md
+- criticism.md
+
+Research Questions
+
+1. Can four-value logic model uncertainty?
+2. Can software systems use E/A/O/I directly?
+3. What contradictions appear?
+
+Success Criteria
+
+- Formal state catalogue
+- Example library
+- Critical review
+- Initial implementation proposal
